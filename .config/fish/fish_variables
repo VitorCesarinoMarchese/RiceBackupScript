@@ -1,0 +1,9 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export BROWSER:zen
+SETUVAR --export GPG_TTY:/dev/pts/0
+SETUVAR --export LS_COLORS:\x3a\x3a\x3a\x3adi\x3d32
+SETUVAR --export QT_QPA_PLATFORM:wayland
+SETUVAR --export QT_QPA_PLATFORMTHEME:qt6ct
+SETUVAR __fish_initialized:4300
+SETUVAR fish_greeting:

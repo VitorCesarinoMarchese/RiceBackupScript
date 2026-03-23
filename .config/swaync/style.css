@@ -1,0 +1,130 @@
+:root {
+  --border-radius: 16px;
+  --border: #185143;
+  --cc-bg: rgba(23, 50, 38, 0.5);
+
+  --widget-background: rgba(23, 50, 38, 0.7);
+  --noti-bg-alpha: 0.6;
+
+  --padding: calc(var(--border-radius) / 2);
+}
+
+
+.notification.critical {
+  background: rgba(80, 20, 20, 0.9);
+}
+
+.notification.low {
+  background: rgba(23, 50, 38, 0.6);
+}
+
+.notification {
+  background: rgba(23, 50, 38, 0.5);
+  padding: 4px;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+}
+
+.notification-content {
+  background: transparent;
+}
+
+.notification-default-action,
+.notification-action {
+  background: transparent;
+}
+
+.notification:hover {
+  background: rgba(23, 50, 38, 1);
+}
+
+.notification-close-button {
+  background: rgba(23, 50, 38, 0.85);
+  color: #eeece3;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  min-width: 22px;
+  min-height: 22px;
+}
+
+.notification-close-button:hover {
+  background: rgba(23, 50, 38, 1);
+}
+
+.widgets>.widget,
+.widget-mpris>carouselindicatordots,
+.widget-mpris>box>button {
+  /* background: var(--widget-background); */
+  background: transparent;
+  border-radius: var(--border-radius);
+  padding: calc(var(--border-radius) / 2);
+  /* border: 1px solid var(--border); */
+}
+
+
+.widget-title>box>button {
+  background: rgba(23, 50, 38, 0.7);
+  color: #eeece3;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+}
+
+.widget-title>box>button:hover {
+  background: rgba(23, 50, 38, 1);
+}
+
+.control-center {
+  border-radius: var(--border-radius);
+}
+
+.control-center-list-placeholder {
+  padding: var(--border-radius);
+}
+
+.notification-group {
+  border-radius: var(--border-radius);
+  padding: 8px;
+}
+
+.widget.widget-mpris {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  border: none;
+}
+
+.widget.widget-mpris>carouselindicatordots {
+  --dots-padding: 4px;
+  padding: var(--dots-padding);
+  padding-left: var(--dots-padding);
+  padding-right: calc(6px + var(--dots-padding));
+  margin: 0;
+  margin-top: var(--padding);
+}
+
+.widget-mpris>box>button:hover {
+  background: rgba(46, 46, 46, 1);
+}
+
+.widget-mpris-player {
+  box-shadow: none;
+  border: 1px solid var(--border);
+  margin: 0 var(--padding);
+}
+
+.widget-mpris-player:only-child {
+  margin: 0;
+}
+
+.notification-row {
+  background: transparent;
+}
+
+.notification-row:hover {
+  background: transparent;
+}
+
+.notification-group {
+  background: transparent;
+}

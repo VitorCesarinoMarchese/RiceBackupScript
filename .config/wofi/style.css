@@ -1,0 +1,63 @@
+* {
+  font-family: "JetBrainsMono Nerd Font Propo", sans-serif;
+  font-size: 16px;
+}
+
+/* Window */
+window {
+  background-color: rgba(50, 48, 47, 0.75);
+  border: 2px solid #32302f;
+  border-radius: 12px;
+}
+
+/* Input box */
+#input {
+  margin: 12px;
+  padding: 10px;
+  border-radius: 8px;
+
+  background-color: rgba(69, 64, 61, 0.9);
+  color: #eeece3;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Entries container */
+#inner-box {
+  margin: 8px 12px 12px 12px;
+}
+
+/* Each entry */
+#entry {
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: #eeece3;
+}
+
+/* Hover */
+#entry:hover {
+  background-color: rgba(56, 92, 72, 0.6);
+}
+
+/* Selected */
+#entry:selected {
+  background-color: rgba(184, 91, 75, 0.25);
+  /* matches your accent */
+  border-bottom: 3px solid #b85b4b;
+  border-right: 3px solid #b85b4b;
+}
+
+/* Text */
+#text {
+  margin-left: 6px;
+}
+
+/* Scroll */
+#scroll {
+  margin: 0px;
+}
+
+/* Image icons */
+#img {
+  margin-right: 8px;
+}
